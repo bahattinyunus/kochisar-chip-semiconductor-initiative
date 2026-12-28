@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿<p align="center">
   <img src="assets/banner.png" alt="KOCHISAR-CHIP Banner" width="100%">
 </p>
